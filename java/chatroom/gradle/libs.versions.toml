@@ -6,7 +6,7 @@ webjars-play = "3.1.0-M5+7-9491b067-SNAPSHOT"
 flot = "0.8.3-1"
 bootstrap = "5.3.8"
 assertj = "3.27.7"
-awaitility = "4.3.0"
+awaitility = "4.4.0"
 
 [libraries]
 junit = { group = "junit", name = "junit", version.ref = "junit" }
