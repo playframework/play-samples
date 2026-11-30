@@ -6,7 +6,7 @@ ebean = "19.6.0" # Sync with Play Ebean version https://github.com/playframework
 h2 = "2.5.252"
 junit = "4.13.2"
 assertj = "3.27.7"
-awaitility = "4.3.0"
+awaitility = "4.4.0"
 mockito = "5.24.0"
 
 [libraries]
