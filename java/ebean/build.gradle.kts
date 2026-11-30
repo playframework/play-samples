@@ -32,7 +32,7 @@ dependencies {
     annotationProcessor("io.ebean:querybean-generator:${libs.versions.ebean.get()}")
 
     testImplementation(libs.junit)
-    testImplementation("org.playframework:play-test_$scalaBinaryVersion:${libs.versions.play.asProvider().get()}")
+    testImplementation("org.playframework:play-test-browser_$scalaBinaryVersion:${libs.versions.play.asProvider().get()}")
     testImplementation(libs.assertj)
     testImplementation(libs.awaitility)
 }

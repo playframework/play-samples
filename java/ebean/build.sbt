@@ -10,6 +10,7 @@ lazy val root = (project in file("."))
     scalaVersion := crossScalaVersions.value.head,
     libraryDependencies ++= Seq(
       guice,
+      playTestBrowser % Test,
       jdbc,
       "com.h2database" % "h2" % "2.5.252",
       "org.awaitility" % "awaitility" % "4.4.0" % Test,

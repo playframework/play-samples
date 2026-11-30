@@ -31,7 +31,7 @@ dependencies {
     implementation(libs.hibernate.core)
 
     testImplementation(libs.junit)
-    testImplementation("org.playframework:play-test_$scalaBinaryVersion:${libs.versions.play.get()}")
+    testImplementation("org.playframework:play-test-browser_$scalaBinaryVersion:${libs.versions.play.get()}")
     testImplementation("org.playframework:play-ahc-ws_$scalaBinaryVersion:${libs.versions.play.get()}")
     testImplementation(libs.awaitility)
     testImplementation(libs.assertj)
