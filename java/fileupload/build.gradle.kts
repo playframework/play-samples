@@ -27,7 +27,7 @@ dependencies {
     implementation("org.playframework:play-logback_$scalaBinaryVersion:${libs.versions.play.get()}")
 
     testImplementation(libs.junit)
-    testImplementation("org.playframework:play-test_$scalaBinaryVersion:${libs.versions.play.get()}")
+    testImplementation("org.playframework:play-test-browser_$scalaBinaryVersion:${libs.versions.play.get()}")
 }
 
 sourceSets {

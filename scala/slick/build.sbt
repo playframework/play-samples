@@ -49,6 +49,7 @@ def sampleProject(name: String) =
       ) ++ scala2OnlyScalacOptions("-Xsource:3").value,
       libraryDependencies ++= Seq(
         guice,
+        playTestBrowser % Test,
         "org.playframework" %% "play-slick" % "7.0.0-M1+177-c6f5fe4e-SNAPSHOT",
         "org.playframework" %% "play-slick-evolutions" % "7.0.0-M1+177-c6f5fe4e-SNAPSHOT",
         "com.h2database" % "h2" % "2.5.252",

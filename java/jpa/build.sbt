@@ -10,6 +10,7 @@ lazy val root = (project in file("."))
     scalaVersion := crossScalaVersions.value.head,
     libraryDependencies ++= Seq(
       guice,
+      playTestBrowser % Test,
       javaJpa,
       "com.h2database" % "h2" % "2.5.252",
       "org.hibernate.orm" % "hibernate-core" % "8.0.0.CR2",
