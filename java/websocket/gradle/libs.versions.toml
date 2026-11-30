@@ -7,7 +7,7 @@ flot = "0.8.3-1"
 bootstrap = "5.3.8"
 junit = "4.13.2"
 assertj = "3.27.7"
-awaitility = "4.3.0"
+awaitility = "4.4.0"
 
 [libraries]
 flot = { group = "org.webjars", name = "flot", version.ref = "flot" }
