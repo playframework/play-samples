@@ -10,7 +10,7 @@ lazy val root = (project in file("."))
       guice,
       jdbc,
       "com.h2database" % "h2" % "2.5.252",
-      "org.awaitility" % "awaitility" % "3.1.6" % Test,
+      "org.awaitility" % "awaitility" % "4.3.0" % Test,
       "org.assertj" % "assertj-core" % "3.12.2" % Test,
       "org.mockito" % "mockito-core" % "5.25.0" % Test,
     ),
