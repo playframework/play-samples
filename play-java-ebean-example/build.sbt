@@ -11,7 +11,7 @@ lazy val root = (project in file("."))
       jdbc,
       "com.h2database" % "h2" % "2.5.252",
       "org.awaitility" % "awaitility" % "3.1.6" % Test,
-      "org.assertj" % "assertj-core" % "3.12.2" % Test,
+      "org.assertj" % "assertj-core" % "3.27.7" % Test,
       "org.mockito" % "mockito-core" % "5.25.0" % Test,
     ),
     (Test / testOptions) += Tests.Argument(TestFrameworks.JUnit, "-a", "-v"),
