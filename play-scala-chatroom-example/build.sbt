@@ -12,7 +12,7 @@ lazy val root = (project in file("."))
       guice,
       "org.webjars" %% "webjars-play" % "3.0.10",
       "org.webjars" % "flot" % "0.8.3-1",
-      "org.webjars" % "bootstrap" % "3.3.7-1",
+      "org.webjars" % "bootstrap" % "3.4.1",
       "net.logstash.logback" % "logstash-logback-encoder" % "7.3",
       "org.jsoup" % "jsoup" % "1.24.1",
       "ch.qos.logback" % "logback-classic" % "1.6.8",
