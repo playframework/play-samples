@@ -8,7 +8,7 @@ lazy val root = (project in file("."))
     scalaVersion := crossScalaVersions.value.head,
     libraryDependencies ++= Seq(
       "org.webjars" %% "webjars-play" % "3.0.10",
-      "org.webjars" % "flot" % "0.8.3",
+      "org.webjars" % "flot" % "0.8.3-1",
       "org.webjars" % "bootstrap" % "3.4.1",
       guice,
       ws,
