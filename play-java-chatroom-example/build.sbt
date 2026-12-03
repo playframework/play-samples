@@ -12,7 +12,7 @@ lazy val root = (project in file("."))
       "org.webjars" % "bootstrap" % "3.4.1",
       guice,
       ws,
-      "org.assertj" % "assertj-core" % "3.12.2" % Test,
+      "org.assertj" % "assertj-core" % "3.27.7" % Test,
       "org.awaitility" % "awaitility" % "4.4.0" % Test
     ),
     (Test / javaOptions) += "-Dtestserver.port=19001",
