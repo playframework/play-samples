@@ -8,12 +8,12 @@ lazy val root = (project in file("."))
     scalaVersion := crossScalaVersions.value.head,
     libraryDependencies ++= Seq(
       "org.webjars" %% "webjars-play" % "2.9.1",
-      "org.webjars" % "flot" % "0.8.3",
+      "org.webjars" % "flot" % "0.8.3-1",
       "org.webjars" % "bootstrap" % "3.4.1",
       guice,
       ws,
       "org.assertj" % "assertj-core" % "3.27.7" % Test,
-      "org.awaitility" % "awaitility" % "3.1.6" % Test
+      "org.awaitility" % "awaitility" % "4.4.0" % Test
     ),
     (Test / javaOptions) += "-Dtestserver.port=19001",
     // Needed to make JUnit report the tests being run
