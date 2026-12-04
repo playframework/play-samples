@@ -188,7 +188,7 @@ jobs:
 
   java-jpa:
     name: "Java :: JPA"
-    uses: playframework/.github/.github/workflows/cmd.yml@v4
+    uses: playframework/.github/.github/workflows/cmd.yml@reduce-maven-central-waits
     needs: changes
     if: ${{ (github.event_name != 'pull_request' && !failure() && !cancelled()) || contains(fromJSON(needs.changes.outputs.samples), 'java-jpa')}}
     with:
