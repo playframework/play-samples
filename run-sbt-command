@@ -10,7 +10,7 @@ sbt_bin="${SBT_BIN:-sbt}"
 # Keep each sbt version in its own JVM instead of reconnecting to a previous lane's server.
 sbt_process_args=(--server --no-server --batch)
 run_sbt1="${RUN_SBT1_TESTS:-true}"
-sbt1_version="${MATRIX_SBT1:-1.13.1}"
+sbt1_version="${MATRIX_SBT1:-1.13.2}"
 sbt2_version="${MATRIX_SBT2:-2.1.2}"
 run_sbt2="${RUN_SBT2_TESTS:-true}"
 
