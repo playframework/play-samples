@@ -13,7 +13,7 @@ lazy val root = (project in file("."))
       playTestBrowser % Test,
       javaJpa,
       "com.h2database" % "h2" % "2.5.252",
-      "org.hibernate.orm" % "hibernate-core" % "8.0.0.CR2",
+      "org.hibernate.orm" % "hibernate-core" % "8.0.0.CR3",
       javaWs % "test",
       "org.awaitility" % "awaitility" % "4.4.0" % "test",
       "org.assertj" % "assertj-core" % "3.27.7" % "test",
