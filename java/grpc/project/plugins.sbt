@@ -1,10 +1,10 @@
 enablePlugins(BuildInfoPlugin)
-val playGrpcV = "0.13.0-M5+139-0cc511c8-SNAPSHOT"
+val playGrpcV = "0.13.0-M5+145-10ba36dd-SNAPSHOT"
 buildInfoKeys := Seq[BuildInfoKey]("playGrpcVersion" -> playGrpcV)
 buildInfoPackage := "play.java.grpc.sample"
 
 resolvers += Resolver.sonatypeCentralSnapshots
-addSbtPlugin("org.playframework" % "sbt-plugin" % "3.1.0-M10-7c4735e4-SNAPSHOT")
+addSbtPlugin("org.playframework" % "sbt-plugin" % "3.1.0-M10-8e58e0a9-SNAPSHOT")
 
 addSbtPlugin("com.lightbend.paradox" % "sbt-paradox" % "0.11.1")
 
