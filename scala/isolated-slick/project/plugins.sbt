@@ -10,4 +10,4 @@ addSbtPlugin("com.github.sbt" % "sbt-slick-codegen" % "2.2.0+36-8b4ed725-SNAPSHO
 
 // The Play plugin
 resolvers += Resolver.sonatypeCentralSnapshots
-addSbtPlugin("org.playframework" % "sbt-plugin" % "3.1.0-M10-7c4735e4-SNAPSHOT")
+addSbtPlugin("org.playframework" % "sbt-plugin" % "3.1.0-M10-8e58e0a9-SNAPSHOT")

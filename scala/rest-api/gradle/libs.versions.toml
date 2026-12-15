@@ -1,10 +1,10 @@
 [versions]
-twirl = "2.1.0-M9+179-f54ceedd-SNAPSHOT"
-play = "3.1.0-M10-7c4735e4-SNAPSHOT"
+twirl = "2.1.0-M9+206-e7d5531b-SNAPSHOT"
+play = "3.1.0-M10-8e58e0a9-SNAPSHOT"
 scala-guice = "7.0.0"
 scala-uri = "4.2.0"
 scalatestplus = "3.2.20.0"
-scalatestplus-play = "8.0.0-M2+95-3cde726d-SNAPSHOT"
+scalatestplus-play = "8.0.0-M2+113-eb7145b0-SNAPSHOT"
 
 [libraries]
 logstash-logback-encoder = { group = "net.logstash.logback", name = "logstash-logback-encoder", version = "9.0" }
