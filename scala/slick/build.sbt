@@ -50,8 +50,8 @@ def sampleProject(name: String) =
       libraryDependencies ++= Seq(
         guice,
         playTestBrowser % Test,
-        "org.playframework" %% "play-slick" % "7.0.0-M1+183-3d2c5fef-SNAPSHOT",
-        "org.playframework" %% "play-slick-evolutions" % "7.0.0-M1+183-3d2c5fef-SNAPSHOT",
+        "org.playframework" %% "play-slick" % "7.0.0-M1+186-a54a1927-SNAPSHOT",
+        "org.playframework" %% "play-slick-evolutions" % "7.0.0-M1+186-a54a1927-SNAPSHOT",
         "com.h2database" % "h2" % "2.5.252",
         specs2 % Test,
       ),
