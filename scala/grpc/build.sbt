@@ -69,7 +69,7 @@ val TestDeps = Seq(
   "org.playframework"       %% "play-grpc-specs2"    % BuildInfo.playGrpcVersion % Test,
   "org.playframework"       %% "play-test"           % playVersion     % Test,
   "org.playframework"       %% "play-specs2"         % playVersion     % Test,
-  "org.scalatestplus.play"  %% "scalatestplus-play"  % "8.0.0-M2+113-eb7145b0-SNAPSHOT" % Test,
+  "org.scalatestplus.play"  %% "scalatestplus-play"  % "8.0.0-M2+116-93a2c462-SNAPSHOT" % Test,
 )
 
 scalaVersion := "2.13.18"

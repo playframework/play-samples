@@ -21,7 +21,7 @@ lazy val root = (project in file("."))
       "org.webjars" %% "webjars-play" % "3.1.0-M5+7-9491b067-SNAPSHOT",
       "org.webjars" % "flot" % "0.8.3-1",
       "org.webjars" % "bootstrap" % "5.3.8",
-      "org.scalatestplus.play" %% "scalatestplus-play" % "8.0.0-M2+113-eb7145b0-SNAPSHOT" % Test,
+      "org.scalatestplus.play" %% "scalatestplus-play" % "8.0.0-M2+116-93a2c462-SNAPSHOT" % Test,
       "org.awaitility" % "awaitility" % "4.4.0" % Test,
     ),
     TwirlKeys.templateImports ++= Seq(
