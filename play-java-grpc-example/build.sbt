@@ -64,7 +64,7 @@ val CompileDeps = Seq(
   "com.typesafe.akka"       %% "akka-http"            % akkaHttpVersion,
   "com.typesafe.akka"       %% "akka-http-spray-json" % akkaHttpVersion,
   // Test Database
-  "com.h2database" % "h2" % "2.5.252"
+  "com.h2database" % "h2" % "2.6.260"
 )
 
 val TestDeps = Seq(
