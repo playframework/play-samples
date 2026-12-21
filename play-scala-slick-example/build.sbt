@@ -29,7 +29,7 @@ def sampleProject(name: String) =
         guice,
         "org.playframework" %% "play-slick" % "6.2.0",
         "org.playframework" %% "play-slick-evolutions" % "6.2.0",
-        "com.h2database" % "h2" % "2.5.252",
+        "com.h2database" % "h2" % "2.6.260",
         specs2 % Test,
       ),
       (Global / concurrentRestrictions) += Tags.limit(Tags.Test, 1)
