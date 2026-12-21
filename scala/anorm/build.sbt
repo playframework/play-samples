@@ -21,7 +21,7 @@ lazy val root = (project in file("."))
       evolutions,
       "com.h2database" % "h2" % "2.5.252",
       "org.playframework.anorm" %% "anorm" % "3.1.1-b9fd366f-SNAPSHOT",
-      "org.scalatestplus.play" %% "scalatestplus-play" % "8.0.0-M2+116-93a2c462-SNAPSHOT" % Test,
+      "org.scalatestplus.play" %% "scalatestplus-play" % "8.0.0-M2+120-682807a1-SNAPSHOT" % Test,
     ),
     scalacOptions ++= List("-feature", "-Werror") ++ scala2OnlyScalacOptions("-Xsource:3").value,
     javacOptions ++= List("-Xlint:unchecked", "-Xlint:deprecation", "-Werror"),

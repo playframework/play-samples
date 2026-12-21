@@ -1,8 +1,8 @@
 [versions]
-twirl = "2.1.0-M9+206-e7d5531b-SNAPSHOT"
-play = "3.1.0-M10-8e58e0a9-SNAPSHOT"
+twirl = "2.1.0-M9+215-15db2c30-SNAPSHOT"
+play = "3.1.0-M10-356a652e-SNAPSHOT"
 scalatestplus = "3.2.20.0"
-scalatestplus-play = "8.0.0-M2+113-eb7145b0-SNAPSHOT"
+scalatestplus-play = "8.0.0-M2+120-682807a1-SNAPSHOT"
 log4j = "2.26.1"
 
 [libraries]
