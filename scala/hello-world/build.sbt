@@ -18,7 +18,7 @@ lazy val root = (project in file("."))
     scalaVersion := crossScalaVersions.value.head,
     libraryDependencies ++= Seq(
       guice,
-      "org.scalatestplus.play" %% "scalatestplus-play" % "8.0.0-M2+116-93a2c462-SNAPSHOT" % Test
+      "org.scalatestplus.play" %% "scalatestplus-play" % "8.0.0-M2+120-682807a1-SNAPSHOT" % Test
     ),
     scalacOptions ++= Seq(
       "-feature",
