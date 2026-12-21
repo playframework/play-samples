@@ -12,7 +12,7 @@ lazy val root = (project in file("."))
     libraryDependencies ++= Seq(
       guice,
       javaJpa,
-      "com.h2database" % "h2" % "2.5.252",
+      "com.h2database" % "h2" % "2.6.260",
       "org.hibernate" % "hibernate-core" % "6.6.59.Final",
       "io.dropwizard.metrics" % "metrics-core" % "4.2.40",
       "com.palominolabs.http" % "url-builder" % "1.1.5",
