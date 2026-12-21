@@ -17,7 +17,7 @@ lazy val root = (project in file("."))
     scalaVersion := crossScalaVersions.value.head,
     libraryDependencies ++= Seq(
       guice,
-      "com.h2database" % "h2" % "2.5.252",
+      "com.h2database" % "h2" % "2.6.260",
       "org.scalatestplus.play" %% "scalatestplus-play" % "8.0.0-M2+120-682807a1-SNAPSHOT" % Test,
     ),
     scalacOptions ++= Seq(
