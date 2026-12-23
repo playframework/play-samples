@@ -12,7 +12,7 @@ lazy val root = (project in file("."))
       guice,
       playTestBrowser % Test,
       // Test Database
-      "com.h2database" % "h2" % "2.5.252",
+      "com.h2database" % "h2" % "2.6.260",
       // Testing libraries for dealing with CompletionStage...
       "org.assertj" % "assertj-core" % "3.27.7" % Test,
       "org.awaitility" % "awaitility" % "4.4.1" % Test,
