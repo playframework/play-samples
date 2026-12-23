@@ -15,7 +15,7 @@ lazy val root = (project in file("."))
       "com.h2database" % "h2" % "2.6.260",
       // Testing libraries for dealing with CompletionStage...
       "org.assertj" % "assertj-core" % "3.27.7" % Test,
-      "org.awaitility" % "awaitility" % "4.4.0" % Test,
+      "org.awaitility" % "awaitility" % "4.4.1" % Test,
     ),
     javacOptions ++= Seq(
       "-encoding", "UTF-8",
