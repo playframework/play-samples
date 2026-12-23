@@ -9,7 +9,7 @@ lazy val root = (project in file("."))
     libraryDependencies ++= Seq(
       guice,
       jdbc,
-      "com.h2database" % "h2" % "2.5.252",
+      "com.h2database" % "h2" % "2.6.260",
       "org.awaitility" % "awaitility" % "4.4.1" % Test,
       "org.assertj" % "assertj-core" % "3.27.7" % Test,
       "org.mockito" % "mockito-core" % "5.25.0" % Test,
