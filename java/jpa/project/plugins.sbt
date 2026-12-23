@@ -3,7 +3,7 @@ resolvers += Resolver.sonatypeCentralSnapshots
 addSbtPlugin("org.playframework" % "sbt-plugin" % "3.1.0-M10-356a652e-SNAPSHOT")
 
 // Web plugins
-addSbtPlugin("com.github.sbt" % "sbt-coffeescript" % "2.1.0-M3+34-538e7588-SNAPSHOT")
+addSbtPlugin("com.github.sbt" % "sbt-coffeescript" % "2.1.0-M3+36-e1902d1c-SNAPSHOT")
 addSbtPlugin("com.github.sbt" % "sbt-less" % "2.1.0-M2+43-6ce8a6dd-SNAPSHOT")
 addSbtPlugin("com.github.sbt" % "sbt-jshint" % "2.1.0-M1+35-9f5a637e-SNAPSHOT")
 addSbtPlugin("com.github.sbt" % "sbt-rjs" % "2.1.0-M1+39-f9d4db01-SNAPSHOT")
