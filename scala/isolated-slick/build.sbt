@@ -112,7 +112,7 @@ lazy val root = (project in file("."))
         // --
         //ExclusionRule("tools.jackson.core"), // Once Play switches to Jackson 3 and we want to avoid version clashes
       ),
-      "org.scalatestplus.play" %% "scalatestplus-play" % "8.0.0-M2+120-682807a1-SNAPSHOT" % Test
+      "org.scalatestplus.play" %% "scalatestplus-play" % "8.0.0-M2+125-09a63d78-SNAPSHOT" % Test
     ),
     (Test / fork) := true
   )

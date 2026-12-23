@@ -24,7 +24,7 @@ lazy val root = (project in file("."))
       "com.github.jnr" % "jnr-ffi" % "2.3.7",
       "org.apache.pekko" %% "pekko-distributed-data" % pekkoVersion,
       "org.apache.pekko" %% "pekko-cluster-typed" % pekkoVersion,
-      "org.scalatestplus.play" %% "scalatestplus-play" % "8.0.0-M2+120-682807a1-SNAPSHOT" % Test
+      "org.scalatestplus.play" %% "scalatestplus-play" % "8.0.0-M2+125-09a63d78-SNAPSHOT" % Test
     ),
     scalacOptions ++= Seq(
       "-feature",
