@@ -6,7 +6,7 @@ h2 = "2.5.252"
 hibernate = "8.0.0.CR3"
 junit = "4.13.2"
 assertj = "3.27.7"
-awaitility = "4.4.0"
+awaitility = "4.4.1"
 mockito = "5.25.0"
 
 [libraries]
