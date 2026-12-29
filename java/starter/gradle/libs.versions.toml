@@ -4,7 +4,7 @@ play = "3.1.0-M10-356a652e-SNAPSHOT"
 junit = "4.13.2"
 h2 = "2.5.252"
 assertj = "3.27.7"
-awaitility = "4.4.0"
+awaitility = "4.4.1"
 
 [libraries]
 junit = { group = "junit", name = "junit", version.ref = "junit" }
